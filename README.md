@@ -2,6 +2,7 @@
 
 AI API Stronger 是一个 Go 语言实现的 AI API 增强代理服务，位于客户端与上游 LLM 服务（OpenAI、Anthropic、Gemini 等）之间，提供请求路由、策略变换、隐私保护、流式响应处理等能力。
 
+# 后续将主要更新 https://github.com/XyzenSun/octopus-customization 与 https://github.com/XyzenSun/beeapi 
 ## 功能特性
 
 - **多渠道路由** — 按 URL 路径将请求分派到不同上游渠道，支持 OpenAI / Anthropic / Gemini 格式
